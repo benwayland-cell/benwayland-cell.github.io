@@ -1,89 +1,61 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Ben Wayland's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Ben Wayland
+Computer Programmer, Game Developer, College Student.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+| <a href="https://bennyboy37.itch.io/">My itch.io page</a>
+| <a href="https://benwayland-cell.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+A student at Brigham Young University Idaho
 
-### Specialized in
+### Experienced in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Godot, python, and C#. Have some experience in using Unity, HTML, and Typescript.
 
 
-### Research interests
+### Coding interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Game development, and system design
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`August 2021 - May 2025`
+__Twin Bridges High School__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+`September 2025 - now`
+__Brigham Young University Idaho__
 
 
 
 ## Awards
 
-`2012`
-President, *Royal Society*, London, UK
+__Divisional Speech, Drama and Debate 2021__ Placed 3rd in Dramatic Oral Interpretation.
 
-Associate, *French Academy of Science*, Paris, France
+__State Speech, Drama and Debate 2024__ Placed 14th in the state in Dramatic Oral Interpretation.
 
+__State FIRST Robotics Competition__ Our team qualified for state every year.
 
+__American Legion Government Senior Survey Contest 2025__ Placed first in the class.
 
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+__Constitutional Essay Contest 2025__ Placed second in the class.
 
 
-## Occupation
 
-`1600`
-__Royal Mint__, London
+## Game Jams
 
-- Warden
-- Minted coins
+__Godot Wild Game Jam #92__ [Slime Wizard Potion Game](https://bennyboy37.itch.io/slime-wizard-potion-game)
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+__The Very Serious Juniper Dev Game Jam__ [The Dizzy Master](https://bennyboy37.itch.io/the-dizzy-master)
 
+__Untitled Game Jam #133__ [Low Quality Cat Game](https://bennyboy37.itch.io/low-quality-cat-game)
 
 
 <!-- ### Footer
