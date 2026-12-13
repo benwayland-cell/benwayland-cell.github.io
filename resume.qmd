@@ -6,6 +6,7 @@ title: Ben Wayland's CV
 Computer Programmer, Game Developer, College Student.
 
 <div id="webaddress">
+  <a href="way25001@byui.edu">way25001@byui.edu</a>
 | <a href="https://bennyboy37.itch.io/">My itch.io page</a>
 | <a href="https://benwayland-cell.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a>
 </div>
@@ -17,7 +18,7 @@ A student at Brigham Young University Idaho
 
 ### Experienced in
 
-Godot, python, and C#. Have some experience in using Unity, HTML, and Typescript.
+Godot, Python, and C#. Have some experience in using Unity, HTML, and Typescript.
 
 
 ### Coding interests
